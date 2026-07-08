@@ -1,0 +1,53 @@
+[
+  {
+    "date": "30-Jun",
+    "start": "5:00 PM",
+    "end": "Nil",
+    "department": "Events",
+    "requestor": "Wesley",
+    "assigned": "JC, Fadli",
+    "venue": "Annex Foyer",
+    "event": "ONE Ocean",
+    "task": "Setup Chairs",
+    "equipment": "Black Folding Chairs",
+    "Qty": "50",
+    "status": "Completed",
+    "priority": "High",
+    "dueBy": "1-Jul",
+    "remarks": "Setup before event"
+  },
+  {
+    "date": "30-Jun",
+    "start": "6:00 AM",
+    "end": "6:00 PM",
+    "department": "FEM",
+    "requestor": "Tan Eng Whee",
+    "assigned": "Francis",
+    "venue": "Marquee",
+    "event": "RoboFest",
+    "task": "Aircon Programming",
+    "equipment": "Air Conditioning",
+    "Qty": "1",
+    "status": "In Progress",
+    "priority": "Medium",
+    "dueBy": "30-Jun",
+    "remarks": "Keep hall cool"
+  },
+  {
+    "date": "1-Jul",
+    "start": "9:00 AM",
+    "end": "4:00 PM",
+    "department": "FEM",
+    "requestor": "Tan Eng Whee",
+    "assigned": "Fadli",
+    "venue": "Newton Room",
+    "event": "Meeting",
+    "task": "Mic Setup",
+    "equipment": "Wireless Microphone",
+    "Qty": "4",
+    "status": "Pending",
+    "priority": "High",
+    "dueBy": "1-Jul",
+    "remarks": "Check batteries"
+  }
+]

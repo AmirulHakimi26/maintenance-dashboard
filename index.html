@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance Operations Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="brand">
+        <img src="logo.png" class="logo">
+        <div>
+            <h1>SCIENCE CENTRE SINGAPORE</h1>
+            <p>Facilities & Maintenance Dashboard</p>
+            <span>Operations & Maintenance Department</span>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <div id="clock" class="clock">--:--</div>
+        <div id="date" class="date">--</div>
+        <div class="online">● Dashboard Online</div>
+    </div>
+</header>
+
+<main class="dashboard">
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+
+        <div class="stat-card pending">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+        </div>
+
+        <div class="stat-card progress">
+            <h3>In Progress</h3>
+            <p id="progressTasks">0</p>
+        </div>
+
+        <div class="stat-card completed">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+        </div>
+    </section>
+
+    <section class="main-grid">
+
+        <div class="main-event">
+            <h2>⭐ Today's Main Event</h2>
+            <div id="mainEvent"></div>
+        </div>
+
+        <div class="task-section">
+            <h2>📋 Today's / Upcoming Tasks</h2>
+            <div id="taskList"></div>
+        </div>
+
+    </section>
+
+    <section class="announcements">
+        <h2>📢 Announcements</h2>
+        <div>Check setup locations before event starts.</div>
+        <div>Confirm chair quantity and AV equipment before standby.</div>
+        <div>Update status once setup is completed.</div>
+        <div>Duty staff to check dashboard every morning.</div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    Science Centre Singapore • Maintenance Dashboard |
+    Last Updated: <span id="lastUpdated">--</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
